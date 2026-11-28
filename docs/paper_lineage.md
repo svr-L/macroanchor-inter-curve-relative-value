@@ -3,7 +3,7 @@
 This repo **evolves directly from** the parent working paper **“The Macro Anchor as a Short-Rate Central Tendency: Bond Risk Premia, Out-of-Sample Discipline, and a Specification Audit.”**
 
 - **Parent research repository:** [MacroAnchor Bond Risk Premia](https://github.com/svr-L/macroanchor-bond-risk-premia)
-- **Parent working paper (in parent repository):** [PDF](https://github.com/svr-L/macroanchor-bond-risk-premia/blob/main/paper/macroanchor_working_paper.pdf)
+- **Parent working paper (SSRN):** [PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684104)
 - **Separate within-curve research:** [MacroAnchor Curve Relative Value](https://github.com/svr-L/macroanchor-curve-relative-value)
 
 > Note: the parent URL is inferred from the author-provided `macroanchor-bond-risk-premia-main.zip` archive name. Its current remote accessibility could not be independently checked. Verify the link when publishing.
