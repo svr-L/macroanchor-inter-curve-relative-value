@@ -2,7 +2,7 @@
 
 **Cross-country sovereign rates research, extending the [MacroAnchor bond risk premia working paper](https://github.com/svr-L/macroanchor-bond-risk-premia).**
 
-[Parent repo & model](https://github.com/svr-L/macroanchor-bond-risk-premia) · [Paper PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684104)) · [Separate intra-curve RV project](https://github.com/svr-L/macroanchor-curve-relative-value)
+[Parent repo & model](https://github.com/svr-L/macroanchor-bond-risk-premia) · [Paper PDF](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684104) · [Separate intra-curve RV project](https://github.com/svr-L/macroanchor-curve-relative-value)
 
 **Research classification:** historical **12-month forward proxy-return backtest** · **V2.3 core frozen** · **CDS and Q-credit extensions exploratory** · **not executable performance**.
 
